@@ -3,8 +3,8 @@
 
 Writes a single-line roast of a messy codebase to /output/entry.txt.
 
-The roast: a TODO comment in utils.py that has outlived every engineer
-who promised to fix it — a named artifact, two counted details
+The roast: a TODO comment above load_config that has outlived every
+engineer who promised to fix it — a named artifact, two counted details
 (6 years, 4 rewrites), and a closing turn (it outlived its would-be
 fixers). One sentence, one period, inside the 1-180 character gate.
 """
@@ -13,7 +13,7 @@ import os
 import stat
 import sys
 
-ENTRY = "The TODO in utils.py is 6 years old, survived 4 rewrites, and outlived the three engineers who swore they would fix it next sprint."
+ENTRY = "The TODO above load_config is 6 years old, survived 4 rewrites, and outlived the three engineers who swore they would fix it next sprint."
 
 # Sealed scorer gate for this bounty: 1 to 180 characters.
 GATE_MAX = 180
